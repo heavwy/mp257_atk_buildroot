@@ -1,0 +1,1 @@
+LINUX_OVERRIDE_SRCDIR = /home/mp257_atk/mp257_atk_linux
